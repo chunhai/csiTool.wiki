@@ -1,3 +1,5 @@
+The three scripts mentioned in the following guide can be gotten from [files](https://github.com/Chunhai/csiTool). Note that you should at least check the interface number according to your own machine. For example, the 5300 interface on your laptop is wlan0 in most common case, but here it is set into wlan1 in setup_monitor_csi.sh and setup_monitor_csi_o.sh.
+
 # Pre-installation on both laptops
 
 Install necessary libraries.
