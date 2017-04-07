@@ -60,7 +60,7 @@ Send data.
 
     sudo ./random_packets 100000 100 1 10000
 
-The first parameter presents the number of packets that are going to be sent, the second is the size of each packet, the third is the transmission mode, the last one is the transmission interval. The sampling rate can be calculated by 1000000/transmission interval.
+The first parameter represents the number of packets that are going to be sent, the second is the size of each packet, the third is the transmission mode, the last one is the transmission interval. The sampling rate can be calculated by 1000000/transmission interval.
 
 You should be able to get csi data now.
 
